@@ -1,0 +1,22 @@
+{
+  "customerId": "CUST-001",
+  "customerEmail": "client@example.com",
+  "items": [
+    {
+      "productId": "PROD-001",
+      "quantity": 2
+    },
+    {
+      "productId": "PROD-006",
+      "quantity": 1
+    }
+  ],
+  "totalAmount": 1785000,
+  "paymentMethod": "WAVE",
+  "shippingAddress": {
+    "street": "123 Rue Example",
+    "city": "Dakar",
+    "zipCode": "10000",
+    "country": "Sénégal"
+  }
+}

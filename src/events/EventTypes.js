@@ -1,0 +1,39 @@
+// src/events/EventTypes.js
+
+/**
+ * Définition de tous les événements du système
+ */
+const EventTypes = {
+    // Événements de commande
+    ORDER_CREATED: 'ORDER_CREATED',
+    ORDER_CONFIRMED: 'ORDER_CONFIRMED',
+    ORDER_CANCELLED: 'ORDER_CANCELLED',
+    ORDER_FAILED: 'ORDER_FAILED',
+
+    // Événements de paiement
+    PAYMENT_PROCESSING: 'PAYMENT_PROCESSING',
+    PAYMENT_COMPLETED: 'PAYMENT_COMPLETED',
+    PAYMENT_FAILED: 'PAYMENT_FAILED',
+    PAYMENT_REFUNDED: 'PAYMENT_REFUNDED',
+
+    // Événements d'inventaire
+    INVENTORY_RESERVED: 'INVENTORY_RESERVED',
+    INVENTORY_RELEASED: 'INVENTORY_RELEASED',
+    INVENTORY_INSUFFICIENT: 'INVENTORY_INSUFFICIENT',
+
+    // Événements de livraison
+    SHIPPING_SCHEDULED: 'SHIPPING_SCHEDULED',
+    SHIPPING_CANCELLED: 'SHIPPING_CANCELLED',
+
+    // Événements de notification
+    NOTIFICATION_SENT: 'NOTIFICATION_SENT',
+
+    // Événements de saga
+    SAGA_STARTED: 'SAGA_STARTED',
+    SAGA_COMPLETED: 'SAGA_COMPLETED',
+    SAGA_FAILED: 'SAGA_FAILED',
+    SAGA_COMPENSATING: 'SAGA_COMPENSATING',
+    SAGA_COMPENSATED: 'SAGA_COMPENSATED'
+};
+
+module.exports = EventTypes;

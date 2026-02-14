@@ -1,0 +1,18 @@
+{
+  "customerId": "CUST-002",
+  "customerEmail": "test@example.com",
+  "items": [
+    {
+      "productId": "PROD-004",
+      "quantity": 10
+    }
+  ],
+  "totalAmount": 12000000,
+  "paymentMethod": "WAVE",
+  "shippingAddress": {
+    "street": "456 Avenue Test",
+    "city": "Thiès",
+    "zipCode": "20000",
+    "country": "Sénégal"
+  }
+}
